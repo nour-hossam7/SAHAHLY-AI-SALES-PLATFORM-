@@ -1,0 +1,5 @@
+full_name,phone_number,email,curriculum,subject,student_count,current_lms,main_challenges,preferred_language,recommended_service,is_demo
+Hossam El-Din (Demo CSV),+20 109 555 0201,hossam.math@example.com,IGCSE,Mathematics,180,Google Classroom,Marking weekly past papers and mock exams takes all weekend,ar,Managed Service,true
+Laila Mansour (Demo CSV),+20 109 555 0202,laila.chem@example.com,American,Chemistry,95,Google Classroom,Need faster homework grading and parent progress reports,en,Teacher Tools,true
+Tarek Soliman (Demo CSV),+20 109 555 0203,tarek.bio@example.com,IB,Biology,210,Moodle,Overwhelmed with mock paper correction and student follow-up,ar,Managed Service,true
+Mariam Farouk (Demo CSV),+20 109 555 0204,mariam.eng@example.com,National,English,60,WhatsApp / Manual,Parents constantly ask for monthly feedback updates,ar,Undecided,true

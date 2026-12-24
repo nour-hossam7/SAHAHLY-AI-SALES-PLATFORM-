@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #F4F7FC;
+  --surface: #FFFFFF;
+  --surface2: #EEF3FB;
+  --stripe: #E4ECF8;
+  --border: #D3DEEE;
+  --text: #12224F;
+  --text2: #4A5A78;
+  --primary: #2E8BF0;
+  --pstrong: #1668C9;
+  --pactive: #0f57ad;
+  --teal: #0d9488;
+  --tealtxt: #0b6f66;
+  --err: #C0392B;
+  --warn-bg: #FDF1D6;
+  --warn-tx: #8a5a00;
+  --ok-bg: #DDF3E6;
+  --ok-tx: #156B3A;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+[dir="rtl"] {
+  font-family: var(--font-cairo), var(--font-jakarta), system-ui, sans-serif;
+}
+
+[dir="ltr"] {
+  font-family: var(--font-jakarta), var(--font-cairo), system-ui, sans-serif;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c5d4e9;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9db6d9;
+}
+
+.sahahly-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 10px 28px rgba(18, 34, 79, 0.05);
+}
+
+.sahahly-btn-primary {
+  background-color: var(--primary);
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(46, 139, 240, 0.28);
+  transition: background-color 150ms ease, transform 150ms ease, box-shadow 150ms ease;
+}
+
+.sahahly-btn-primary:hover:not(:disabled) {
+  background-color: var(--pstrong);
+  transform: translateY(-1px);
+}
+
+.sahahly-btn-primary:active:not(:disabled) {
+  background-color: var(--pactive);
+  transform: translateY(0);
+}
+
+.sahahly-btn-primary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.sahahly-btn-secondary {
+  background-color: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  font-weight: 600;
+  border-radius: 10px;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.sahahly-btn-secondary:hover:not(:disabled) {
+  background-color: var(--surface2);
+  border-color: #b8c8e0;
+}
